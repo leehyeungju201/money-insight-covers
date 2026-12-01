@@ -529,7 +529,7 @@ s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'
 fbq('init','1598159652057450');fbq('track','PageView',{page:'C'});
 (function(){var sent={};window.addEventListener('scroll',function(){var h=document.documentElement,p=(h.scrollTop+innerHeight)/h.scrollHeight;
 [50,90].forEach(function(k){if(p*100>=k&&!sent[k]){sent[k]=1;fbq('trackCustom','Scroll'+k,{page:'C'});}});},{passive:true});
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="docs.google.com/forms"]');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="docs.google.com/forms"],a[href*="#apply"]');
 if(a)fbq('track','Lead',{page:'C',button:(a.className||'link')});},true);})();
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1598159652057450&ev=PageView&noscript=1"/></noscript>

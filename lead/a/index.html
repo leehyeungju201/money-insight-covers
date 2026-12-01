@@ -265,8 +265,7 @@
   @media (max-width:360px){ .cover h1{font-size:33px} .big-num{font-size:44px} }
   @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none !important} }
 
-  /* ===== v2 라이트 테마 (2026-10-20, 원장님 "너무 KPW 같잖아, 좀 더 라이트하게") =====
-     밝은 바탕 · 네이비는 글자/버튼만 · 민트 보조색 1개 · Pretendard 중심(명조는 결과 숫자/유형명만) */
+  
   :root{
     --mint:#2FA58C; --mint-ink:#1D7F6B; --mint-tint:#E4F4EF; --ivory:#FAF8F3;
     --page:#F4F5F8; --r:12px; --soft:0 1px 2px rgba(30,42,90,.04), 0 4px 14px rgba(30,42,90,.05);
@@ -363,8 +362,7 @@
   .bar-main:active{background:#162048}
   .bar-kakao{border-radius:var(--r)}
 
-  /* ===== v3 다크 테마 (2026-10-20, 원장님 "다크로 해주고 바로 광고에 적용") =====
-     v2 라이트 구성 그대로 + 바탕만 어둡게. 토큰 재정의 → 네이비 면 버튼은 민트로 */
+  
   :root{
     --bg:#141826; --surface:#1E2335; --surface-2:#262C42;
     --ivory:#141826; --page:#141826; --paper:#1E2335; --head-bg:#191D2C;
@@ -415,7 +413,6 @@
   .bar.hide-near{transform:translateY(110%) !important}
   .fine.privacy{margin-top:6px; font-size:11.5px; color:var(--ink-3)}
 </style>
-<!-- Meta Pixel (2026-10-23) — 들어온 사람(PageView) · 끝까지 읽음(Scroll50/90) · 신청 버튼(Lead). ID는 1598159652057450 교체 -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;

@@ -340,74 +340,73 @@ body{background:var(--bg);color:var(--text)}
 .tie .tmp{display:block;margin-top:8px;font-size:13px;color:var(--sub)}
 .tie a.b.k{color:#0d0c0b;text-decoration:none}
 .nav a[aria-current]{color:var(--gold)}
+</style><style>/* 12-08 밤 3차 */
+.sv6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.sv6c{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line2);border-radius:4px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.sv6c:hover{border-color:var(--gold)}
+.sv6c .th{display:block;aspect-ratio:16/9;overflow:hidden;background:#0d0c0b;border-bottom:1px solid var(--line2)}
+.sv6c .th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.sv6c .th img.tall{object-fit:contain;object-position:center}
+.sv6c .k{font-family:'Newsreader',serif;font-size:12px;letter-spacing:.16em;color:var(--bronze);margin:16px 20px 0}
+.sv6c b{font-family:'Noto Serif KR',serif;font-size:19px;line-height:28px;font-weight:600;margin:4px 20px 0;word-break:keep-all}
+.sv6c small{font-size:14px;line-height:22px;color:var(--sub);margin:4px 20px 0;word-break:keep-all}
+.sv6c .mo{margin:auto 20px 18px;padding-top:12px;font-size:13px;color:var(--gold)}
+.wks{display:flex;flex-direction:column;gap:56px;margin-top:40px}
+.wk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:center;scroll-margin-top:90px}
+.wk:nth-child(even) .wkimg{order:2}
+.wkimg{margin:0;border:1px solid var(--line2);border-radius:4px;overflow:hidden;background:#0d0c0b}
+.wkimg img{display:block;width:100%;height:auto}
+.wkimg.ph2l{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;padding:24px 18px 14px}
+.ph2l .phn{width:44%;max-width:220px;border:1px solid var(--line2);border-radius:18px;overflow:hidden}
+.ph2l figcaption{width:100%;text-align:center;font-size:13px;color:var(--sub)}
+.wkt .k{font-family:'Newsreader',serif;font-size:13px;letter-spacing:.16em;color:var(--bronze)}
+.wkt h3{font-family:'Noto Serif KR',serif;font-size:28px;line-height:38px;font-weight:600;color:var(--ink);margin:6px 0 2px;word-break:keep-all}
+.wkt .who{font-size:14px;color:var(--gold)}
+.wkt p{font-size:16px;line-height:27px;color:var(--text);margin:12px 0 0;word-break:keep-all}
+.wkt ul{list-style:none;margin:14px 0 0;padding:0}
+.wkt li{padding:9px 0;border-top:1px dashed var(--line2);font-size:15px;color:var(--text)}
+.wka{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.wka a.b.k{color:#0d0c0b;text-decoration:none}.wka a.b.o{text-decoration:none}
+.wkcap{font-size:12px;color:var(--sub);padding:8px 12px;border-top:1px solid var(--line2)}
+.wkt .wknote{font-size:13px;line-height:20px;color:var(--sub);margin-top:10px}
+.fee4{grid-template-columns:1fr!important;gap:26px}
+.fee4>div{scroll-margin-top:90px}
+@media(min-width:901px){.fee4>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);column-gap:44px;align-items:start}
+.fee4>div>*{grid-column:1}.fee4>div>.pz{grid-column:2;grid-row:1/span 8;margin-top:0}}
+@media(max-width:1000px){.sv6{grid-template-columns:repeat(2,minmax(0,1fr))}.wk{grid-template-columns:1fr;gap:22px}.wk:nth-child(even) .wkimg{order:0}}
+@media(max-width:560px){.sv6{grid-template-columns:1fr}.wkt h3{font-size:23px;line-height:32px}}
+.apply{scroll-margin-top:90px}
 </style></head><body>
 <header class="hd"><div class="util"><div class="in"><span class="uaff">이형주 재무설계사</span><a href="https://blog.naver.com/money__insight" target="_blank" rel="noopener">블로그</a><a href="https://www.youtube.com/@zzorbi" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/money__insight/" target="_blank" rel="noopener">인스타그램</a></div></div>
 <div class="bar"><div class="in"><a class="logo" href="index.html"><span class="wm">Lee Hyeung Ju</span><span class="sb">이형주 재무설계사 · FINANCIAL PLANNING</span></a>
-<nav class="nav" id="nav"><a href="#top" aria-current="page">1분 점검</a><a href="#services">하는 일</a><a href="process.html">상담 과정</a><a href="fee.html">비용</a><a href="about.html">소개</a><a href="visit.html">오시는 길</a><a href="lecture.html">강의</a></nav>
-<div class="ctas"><a class="b k" href="#apply">상담 문의</a>
+<nav class="nav" id="nav"><a href="index.html" aria-current="page">홈</a><a href="about.html">소개</a><a href="services.html">하는 일</a><a href="fee.html">비용</a><a href="lecture.html">강의</a><a href="visit.html">오시는 길</a></nav>
+<div class="ctas"><a class="b k" href="apply.html">상담 문의</a>
 <button class="menu" aria-label="메뉴" onclick="document.getElementById('nav').classList.toggle('open')"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button></div></div></div></header>
 
 <section class="hero q" id="top"><div class="slide on" style="background-image:url(assets/hero.jpg)"><div class="in">
 <div><div class="eb">1분 재무 점검</div><h1><span>저축 ⁠· 비상금 ⁠· 대출,</span><br><span>1분이면 보입니다</span></h1><div class="who"><b>이형주 재무설계사</b><small><span class="nw">종합 재무설계 ⁠·</span> <span class="nw">병⁠·⁠의원 재무 ⁠·</span> <span class="nw">개인사업자 컨설팅 ⁠·</span> <span class="nw">경제&amp;금융 강의</span></small></div></div>
-<form class="box" id="ck" autocomplete="off" novalidate aria-label="1분 재무 점검"><div class="ck4"><div><label for="ckI">한 달 실수령액</label><div class="won"><input id="ckI" type="text" inputmode="numeric" autocomplete="off" placeholder="400" aria-describedby="ckIh"><span>만원</span></div><span class="hint" id="ckIh">세금 떼고 들어오는 돈</span></div><div><label for="ckX">한 달에 쓰는 돈</label><div class="won"><input id="ckX" type="text" inputmode="numeric" autocomplete="off" placeholder="300" aria-describedby="ckXh"><span>만원</span></div><span class="hint" id="ckXh">카드값 ⁠· 고정지출 ⁠· 대출 상환 포함</span></div><div><label for="ckL">한 달 대출 상환액</label><div class="won"><input id="ckL" type="text" inputmode="numeric" autocomplete="off" placeholder="50" aria-describedby="ckLh"><span>만원</span></div><span class="hint" id="ckLh">원금 + 이자, 없으면 0</span></div><div><label for="ckB">바로 꺼낼 수 있는 돈</label><div class="won"><input id="ckB" type="text" inputmode="numeric" autocomplete="off" placeholder="600" aria-describedby="ckBh"><span>만원</span></div><span class="hint" id="ckBh">입출금 통장 ⁠· 예금</span></div></div><button class="b k run" type="submit">확인하기</button><p class="ckerr" id="ckE" role="alert"></p><div class="res3 demo" id="ckR"><div class="cap3"><i>예시</i><span id="ckC">실수령 400 ⁠· 지출 300 ⁠· 대출 상환 50 ⁠· 바로 꺼낼 돈 600 (만원)</span></div><div class="m3" aria-live="polite"><div><span class="l">저축률</span><b id="r1">25%</b><div class="bar"><i id="b1" style="width:25%"></i></div><small id="s1">번 돈의 25%를 남깁니다.</small></div><div><span class="l">비상자금</span><b id="r2">2.0개월</b><div class="bar"><i id="b2" style="width:17%"></i></div><small id="s2">지금처럼 쓰면 2.0개월 버틸 수 있습니다.</small></div><div><span class="l">대출 상환 비율</span><b id="r3">12.5%</b><div class="bar"><i id="b3" style="width:12.5%"></i></div><small id="s3">번 돈의 12.5%가 대출 상환으로 나갑니다.</small></div></div></div><a class="b o go" href="#apply">내 숫자로 자세히 상담하기</a><p class="keep"><span class="nw">입력한 숫자는 저장하지 않습니다.</span> <span class="nw">좋고 나쁨의 기준은 사람마다 달라 상담에서 함께 봅니다.</span></p></form>
+<form class="box" id="ck" autocomplete="off" novalidate aria-label="1분 재무 점검"><div class="ck4"><div><label for="ckI">한 달 실수령액</label><div class="won"><input id="ckI" type="text" inputmode="numeric" autocomplete="off" placeholder="400" aria-describedby="ckIh"><span>만원</span></div><span class="hint" id="ckIh">세금 떼고 들어오는 돈</span></div><div><label for="ckX">한 달에 쓰는 돈</label><div class="won"><input id="ckX" type="text" inputmode="numeric" autocomplete="off" placeholder="300" aria-describedby="ckXh"><span>만원</span></div><span class="hint" id="ckXh">카드값 ⁠· 고정지출 ⁠· 대출 상환 포함</span></div><div><label for="ckL">한 달 대출 상환액</label><div class="won"><input id="ckL" type="text" inputmode="numeric" autocomplete="off" placeholder="50" aria-describedby="ckLh"><span>만원</span></div><span class="hint" id="ckLh">원금 + 이자, 없으면 0</span></div><div><label for="ckB">바로 꺼낼 수 있는 돈</label><div class="won"><input id="ckB" type="text" inputmode="numeric" autocomplete="off" placeholder="600" aria-describedby="ckBh"><span>만원</span></div><span class="hint" id="ckBh">입출금 통장 ⁠· 예금</span></div></div><button class="b k run" type="submit">확인하기</button><p class="ckerr" id="ckE" role="alert"></p><div class="res3 demo" id="ckR"><div class="cap3"><i>예시</i><span id="ckC">실수령 400 ⁠· 지출 300 ⁠· 대출 상환 50 ⁠· 바로 꺼낼 돈 600 (만원)</span></div><div class="m3" aria-live="polite"><div><span class="l">저축률</span><b id="r1">25%</b><div class="bar"><i id="b1" style="width:25%"></i></div><small id="s1">번 돈의 25%를 남깁니다.</small></div><div><span class="l">비상자금</span><b id="r2">2.0개월</b><div class="bar"><i id="b2" style="width:17%"></i></div><small id="s2">지금처럼 쓰면 2.0개월 버틸 수 있습니다.</small></div><div><span class="l">대출 상환 비율</span><b id="r3">12.5%</b><div class="bar"><i id="b3" style="width:12.5%"></i></div><small id="s3">번 돈의 12.5%가 대출 상환으로 나갑니다.</small></div></div></div><a class="b o go" href="apply.html">내 숫자로 자세히 상담하기</a><p class="keep"><span class="nw">입력한 숫자는 저장하지 않습니다.</span> <span class="nw">좋고 나쁨의 기준은 사람마다 달라 상담에서 함께 봅니다.</span></p></form>
 </div></div></section>
-
-<section class="in sec" id="services"><div class="kick"><span class="no">01</span>Comprehensive financial planning</div><h2>종합 재무설계 컨설팅</h2>
+<section class="in sec" id="services"><div class="kick"><span class="no">01</span>What I do</div><h2>하는 일</h2>
 <p class="lead">보험 ⁠· 투자 ⁠· 은퇴 ⁠· 세금 ⁠· 상속 ⁠· 부동산까지 흩어진 재무를 진단하고, 하나의 계획으로 관리합니다. 개인과 가족, 병⁠·⁠의원, 개인사업자, 기업⁠·⁠기관을 대상으로 각각에 맞는 도구와 방식으로 컨설팅합니다.</p>
-<div class="svc4"><a href="fee.html"><span class="n">01</span><span><b>개인 종합 재무설계</b><small>진단 ⁠· 리포트 ⁠· 실행 계획 ⁠· 정기 관리</small></span></a><a href="fee.html"><span class="n">02</span><span><b>병⁠·⁠의원 재무 컨설팅</b><small>Dr.CFO ⁠· 세금 점검 ⁠· 연말 예상 세금 ⁠· 관리 보고서</small></span></a><a href="fee.html"><span class="n">03</span><span><b>개인사업자 재무 컨설팅</b><small>손익⁠·⁠세금 흐름 ⁠· 자금 분리 ⁠· 노후 준비</small></span></a><a href="lecture.html"><span class="n">04</span><span><b>기업⁠·⁠기관 경제&amp;금융 강의</b><small>대기업 ⁠· 중소기업 ⁠· 공공기관 임직원</small></span></a></div></section>
-
-<div class="alt"><section class="in sec" id="lumy"><div class="lm"><div><div class="kick"><span class="no">02</span>AI asset assistant</div><h2><span class="nw">돈과 내 자산을 묻는</span> <span class="nw">AI 비서, 루미핀</span></h2>
-<ul class="mini"><li><span>01</span><div><b>AI 비서에게 묻습니다</b><small>돈과 내 자산에 대해 물으면 AI 비서가 답합니다.</small></div></li><li><span>02</span><div><b>진단 리포트가 나옵니다</b><small>소득⁠·지출⁠·자산⁠·부채를 적으면 요약, 건전성, 자산⁠·⁠부채로 나눠 보여 줍니다.</small></div></li><li><span>03</span><div><b>계좌는 연결하지 않습니다</b><small>은행⁠·⁠카드 계좌 연동 없이, 적은&nbsp;숫자로만 계산합니다.</small></div></li></ul>
-<p class="tie"><a class="b k" href="https://lumyfin.13.124.141.215.sslip.io/" target="_blank" rel="noopener">루미핀 열어 보기 ↗</a> <small class="tmp">시험 운영 중인 임시 주소입니다.</small></p>
-<p class="note">입력하신 값에 따른 참고 자료이며 투자 권유가 아닙니다.</p></div>
-<div><div class="ph2"><figure><div class="phone"><img src="assets/lumy_balance.png" width="780" height="1688" alt="루미핀 자산·부채 화면 예시. 가상 인물의 재무상태표와 자산 구성"></div><figcaption>자산⁠·⁠부채 화면</figcaption></figure>
-<figure><div class="phone"><img src="assets/lumy_summary.png" width="780" height="1688" alt="루미핀 요약 화면 예시. 가상 인물의 순자산과 진단 요약"></div><figcaption>요약 화면</figcaption></figure></div><div class="extag">예시 화면 ⁠· 가상 인물</div></div></div></section></div>
-
-<div class="light"><section class="in apply" id="apply"><div class="row ed">
-<div class="t"><h2>상담 문의</h2><ul class="plist"><li>신청서에는 소득⁠·자산⁠·대출 같은 재무정보를 적지 마세요.</li><li>신청⁠·⁠리포트 단계에서는 상품을 권유하지 않습니다.</li><li>문자로 금융정보를 먼저 요구하지 않습니다.</li></ul></div>
-<div class="form">
-<form id="f" action="https://docs.google.com/forms/d/e/1FAIpQLScEzvozm510wXqi6RQnD4XOTuIXA0N8yHzjfdtA5SakGg-c5g/formResponse" method="POST" target="gf" novalidate>
-<div class="fr"><div><label class="q" for="nm" style="margin-top:0">성함 <em>*</em></label><input id="nm" type="text" name="entry.1347630926" autocomplete="name" maxlength="30"></div>
-<div><label class="q" for="ph" style="margin-top:0">휴대폰 번호 <em>*</em></label><input id="ph" type="tel" name="entry.512632246" autocomplete="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13"></div></div>
-<label class="q">이야기 나누고 싶은 주제 <em>*</em> <small style="font-weight:300;color:var(--sub)">여러 개 선택 가능</small></label><div class="opts" id="tp"><label><input type="checkbox" name="entry.853890767" value="지출·저축 점검"><span>지출⁠·⁠저축 점검</span></label><label><input type="checkbox" name="entry.853890767" value="목돈 마련"><span>목돈 마련</span></label><label><input type="checkbox" name="entry.853890767" value="내 집 마련 계획"><span>내 집 마련 계획</span></label><label><input type="checkbox" name="entry.853890767" value="노후 준비"><span>노후 준비</span></label><label><input type="checkbox" name="entry.853890767" value="자녀 교육 계획"><span>자녀 교육 계획</span></label><label><input type="checkbox" name="entry.853890767" value="세금·연말정산"><span>세금⁠·⁠연말정산</span></label><label><input type="checkbox" name="entry.853890767" value="아직 잘 모르겠어요"><span>아직 잘 모르겠어요</span></label></div>
-<label class="q">연락 받기 편한 시간 <em>*</em></label><div class="opts" id="tm"><label><input type="radio" name="entry.2143592087" value="평일 낮"><span>평일 낮</span></label><label><input type="radio" name="entry.2143592087" value="평일 저녁"><span>평일 저녁</span></label><label><input type="radio" name="entry.2143592087" value="주말"><span>주말</span></label></div>
-<div class="fr"><div><label class="q">나이대 <em>*</em></label><div class="opts" id="ag"><label><input type="radio" name="entry.1777392852" value="20대"><span>20대</span></label><label><input type="radio" name="entry.1777392852" value="30대"><span>30대</span></label><label><input type="radio" name="entry.1777392852" value="40대"><span>40대</span></label><label><input type="radio" name="entry.1777392852" value="50대"><span>50대</span></label><label><input type="radio" name="entry.1777392852" value="60대 이상"><span>60대 이상</span></label></div></div><div><label class="q">성별 <em>*</em></label><div class="opts" id="sx"><label><input type="radio" name="entry.402132239" value="남성"><span>남성</span></label><label><input type="radio" name="entry.402132239" value="여성"><span>여성</span></label></div></div></div>
-<input type="hidden" name="entry.1609001030" id="src" value="홈페이지">
-<details><summary>개인정보 수집⁠·⁠이용 안내 (필수)</summary>
-⁠· 수집 항목: 성함, 휴대전화번호, 성별, 나이대, 관심 주제, 연락 희망 시간, 유입 경로<br>⁠· 목적: 재무상담 신청 확인, 재무정보 입력 링크 발송, 상담 일정 연락<br>⁠· 보유 기간: 상담 종료 후 1년까지 보관 후 파기 (신청을 취소하시면 바로, 상담이 진행되지 않으면 3개월 뒤 파기)<br>⁠· 제3자 제공: 받은 정보는 다른 회사⁠·⁠기관에 제공하지 않습니다.<br>⁠· 국외 저장: 제출하시는 때 Google LLC(미국)의 Google 설문지 서버로 전송⁠·⁠저장되며(신청 접수 목적), 운영자가 내려받은 뒤 삭제합니다. 국외 저장을 원하지 않으시면 아래 연락처로 문자⁠·⁠전화 신청하실 수 있습니다.<br>⁠· 처리 담당⁠·⁠문의: 이형주 ⁠· 010-5784-8803<br>⁠· 동의를 거부할 권리가 있으며, 거부하시면 재무상담 신청이 어렵습니다. 자세한 내용은 <a href="lead/privacy/index.html">개인정보처리방침</a></details>
-<label class="agree"><input type="checkbox" id="a1" name="entry.398207398" value="위 내용에 동의합니다"><span>[필수] 개인정보 수집⁠·⁠이용에 동의합니다</span></label>
-<label class="agree"><input type="checkbox" id="nw"><span>[선택] 새 재무정보⁠·⁠이벤트 소식을 문자로 받겠습니다 <small style="color:var(--sub)">(발신: 머니인사이트 이형주 ⁠· 언제든 수신거부 가능 ⁠· 상담 신청과 무관)</small></span></label>
-<input type="hidden" name="entry.1845887480" id="nwv" value="동의하지 않습니다">
-<div class="err" id="er"></div>
-<button class="b k sub" type="submit">상담 신청하기</button>
-</form>
-<div class="done" id="dn"><div class="eb">Thank you</div><h3>신청이 접수되었습니다</h3><p>확인 후 남겨 주신 번호로 연락드리겠습니다. 재무정보는 문자로 먼저 요구하지 않습니다.</p></div>
-<iframe name="gf" id="gf" title="신청 전송" style="display:none"></iframe>
-</div></div></section></div>
+<div class="sv6"><a class="sv6c" href="services.html#w-personal"><span class="th"><img src="assets/desk.jpg" alt="" loading="lazy"></span><span class="k">PERSONAL</span><b>개인 종합 재무설계</b><small>진단 · 리포트 · 실행 계획 · 정기 관리</small><span class="mo">자세히 보기 →</span></a><a class="sv6c" href="services.html#w-clinic"><span class="th"><img src="assets/svc_drcfo.jpg" alt="" loading="lazy"></span><span class="k">CLINIC</span><b>병⁠·⁠의원 재무 컨설팅 — Dr.CFO</b><small>월간 재무 리포트 · 예상 세금 · 세무사 협업</small><span class="mo">자세히 보기 →</span></a><a class="sv6c" href="services.html#w-business"><span class="th"><img src="assets/svc_bizreport.jpg" alt="" loading="lazy"></span><span class="k">BUSINESS</span><b>개인사업자 재무 컨설팅</b><small>손익·세금 흐름 · 자금 분리 · 노후 준비</small><span class="mo">자세히 보기 →</span></a><a class="sv6c" href="services.html#w-lumy"><span class="th"><img src="assets/lumy_ai_home.jpg" alt="" loading="lazy" class="tall"></span><span class="k">APP</span><b>루미핀 — 자산관리 AI 비서</b><small>돈과 내 자산을 묻는 AI 비서</small><span class="mo">자세히 보기 →</span></a><a class="sv6c" href="services.html#w-class"><span class="th"><img src="assets/svc_classtailor.jpg" alt="" loading="lazy"></span><span class="k">EDUCATION</span><b>클래스테일러</b><small>학원·강사 맞춤 영어 수업 자료</small><span class="mo">자세히 보기 →</span></a></div></section>
+<section class="in sec" id="process"><div class="kick"><span class="no">02</span>How it works</div><h2><span class="nw">국제 표준 6단계</span> <span class="nw">재무설계 프로세스</span></h2>
+<p class="lead">재무설계 국제 기준(FPSB)의 여섯 단계를 그대로 따릅니다. 단계마다 하는 일, 준비하실 것, 받으시는 것을 적었습니다.</p>
+<ol class="pst"><li><span class="no5">1</span><h3>관계 설정<small>Relationship</small></h3><div><span class="l">하는 일</span><p>무엇이 고민인지 듣고, 무엇을 어디까지 볼지와 비용⁠·⁠진행 방식을 먼저 정합니다.</p></div><div><span class="l">준비하실 것</span><p>편한 통화 시간</p></div><div><span class="l">받으시는 것</span><p>상담 범위와 일정</p></div></li><li><span class="no5">2</span><h3>정보 수집<small>Information</small></h3><div><span class="l">하는 일</span><p>목표와 지금 상황(자산⁠·⁠부채⁠·⁠수입⁠·⁠지출, 가입한 보험⁠·⁠연금)을 함께 정리합니다.</p></div><div><span class="l">준비하실 것</span><p>월 실수령액, 고정지출, 대출 잔액<small>문자로 보내지 마시고, 상담 때 알려 주시면 됩니다.</small></p></div><div><span class="l">받으시는 것</span><p>목표 목록과 우선순위</p></div></li><li><span class="no5">3</span><h3>분석⁠·⁠평가<small>Analysis</small></h3><div><span class="l">하는 일</span><p>재무상태 · 현금흐름 · 은퇴 · 세금 · 보장을 지표로 진단합니다.</p></div><div><span class="l">준비하실 것</span><p>없습니다.</p></div><div><span class="l">받으시는 것</span><p>재무상태표와 현금흐름표가 담긴 분석 리포트</p></div></li><li><span class="no5">4</span><h3>설계안 수립<small>Recommendation</small></h3><div><span class="l">하는 일</span><p>목표별 선택지와 장단점을 보여 드리고, 고르는 것은 고객입니다.</p></div><div><span class="l">준비하실 것</span><p>먼저 이루고 싶은 목표</p></div><div><span class="l">받으시는 것</span><p>목표별 실행 계획</p></div></li><li><span class="no5">5</span><h3>실행<small>Implementation</small></h3><div><span class="l">하는 일</span><p>고른 계획의 할 일과 순서를 정합니다. 세무⁠·⁠법률처럼 자격이 필요한 일은 전문가와 함께합니다.</p></div><div><span class="l">준비하실 것</span><p>없습니다.</p></div><div><span class="l">받으시는 것</span><p>할 일 목록과 순서</p></div></li><li><span class="no5">6</span><h3>모니터링<small>Review</small></h3><div><span class="l">하는 일</span><p>미리 정한 때에 계획대로 되는지 다시 보고, 바뀐 일을 계획에 반영합니다.</p></div><div><span class="l">준비하실 것</span><p>그동안 바뀐 일<small>이직 ⁠· 출산 ⁠· 이사 등</small></p></div><div><span class="l">받으시는 것</span><p>점검 결과와 다음 점검 날짜</p></div></li></ol>
+<div class="pend"><a class="b k" href="apply.html">상담 신청하기</a></div>
+<div class="h3k ko" style="margin-top:56px">상담의 원칙</div><div class="pr3"><div><b>고객 중심</b><small>고객의 재무 목표를<br>기준으로 설계합니다</small></div><div><b>권유 없는 진단</b><small>진단⁠·⁠리포트 단계에서는 상품을<br>권유하지 않습니다</small></div><div><b>정보 보호</b><small>금융정보를 문자로 먼저<br>요구하지 않습니다</small></div></div></section>
 <footer class="ft"><div class="in">
 <div class="wm">Lee Hyeung Ju</div><div class="sb">이형주 재무설계사 · FINANCIAL PLANNING &amp; CONSULTING</div>
 <div class="cols">
-<div><h4>Services</h4><a href="#top">1분 재무 점검</a><a href="#services">하는 일</a><a href="#lumy">루미핀</a><a href="fee.html">컨설팅과 비용</a><a href="about.html#program">재무설계 프로그램</a><a href="lecture.html">경제&amp;금융 강의</a></div>
+<div><h4>Services</h4><a href="#top">1분 재무 점검</a><a href="#services">하는 일</a><a href="services.html#w-lumy">루미핀</a><a href="fee.html">컨설팅과 비용</a><a href="about.html#program">재무설계 프로그램</a><a href="lecture.html">경제&amp;금융 강의</a></div>
 <div><h4>Channels</h4><a href="https://blog.naver.com/money__insight" target="_blank" rel="noopener">블로그 — 돈이 보이는 생활</a><a href="https://www.youtube.com/@zzorbi" target="_blank" rel="noopener">유튜브 — 쪼르비 · 어린이 금융</a><a href="https://www.instagram.com/money__insight/" target="_blank" rel="noopener">인스타그램</a></div>
 <div><h4>About</h4><a href="about.html">소개</a><span>이형주 재무설계사</span><span>투자권유대행인 ⁠· 퇴직연금모집인</span></div>
-<div><h4>Information</h4><a href="process.html">상담 과정</a><a href="visit.html">오시는 길</a><a href="#apply">상담 문의</a><a href="lead/privacy/index.html">개인정보처리방침</a></div></div>
+<div><h4>Information</h4><a href="#process">상담 과정</a><a href="visit.html">오시는 길</a><a href="apply.html">상담 문의</a><a href="lead/privacy/index.html">개인정보처리방침</a></div></div>
 <div class="legal"><span>본 자료는 참고용 정보이며 투자 권유⁠·⁠수익 보장이 아닙니다. 특정 상품을 추천하지 않습니다.</span><span>투자 판단과 책임은 본인에게 있으며, 세율⁠·한도⁠·공제액은 해당 연도 기준으로 다시 확인합니다.</span><span>이형주 재무설계사 ⁠· 투자권유대행인 ⁠· 퇴직연금모집인</span></div>
 <div class="copy">© 2026 이형주 재무설계사</div>
 </div></footer><script>
-(function(){var S=document.querySelectorAll('.slide'),B=[],i=0,t;document.querySelectorAll('.slide').forEach(function(s){s.querySelectorAll('.prog button').forEach(function(b){B.push(b)})});
-function go(n){i=n;S.forEach(function(s,k){s.classList.toggle('on',k==n)});B.forEach(function(b){var on=+b.dataset.i==n;b.classList.remove('on');void b.offsetWidth;if(on)b.classList.add('on')});clearTimeout(t);t=setTimeout(function(){go((i+1)%S.length)},7000)}
-B.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.i)})});if(S.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(function(){go(1)},7000);
-document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
-var M={"a": "광고-A체크카드", "b": "광고-B연말정산", "c": "광고-C돈관리테스트", "yt": "유튜브", "insta": "인스타그램", "blog": "기타"},q=new URLSearchParams(location.search),s=(q.get('src')||'').toLowerCase();if(M[s])document.getElementById('src').value=M[s];
-var f=document.getElementById('f'),er=document.getElementById('er'),sent=false;function one(id){return document.querySelector('#'+id+' input:checked')}
-f.addEventListener('submit',function(ev){var n=f.querySelector('#nm').value.trim(),p=f.querySelector('#ph').value.replace(/[^0-9]/g,''),m='';
-if(!n)m='성함을 적어 주세요.';else if(!/^01[016789][0-9]{7,8}$/.test(p))m='휴대폰 번호를 확인해 주세요.';else if(!one('tp'))m='이야기 나누고 싶은 주제를 하나 이상 골라 주세요.';
-else if(!one('tm'))m='연락 받기 편한 시간을 골라 주세요.';else if(!one('ag'))m='나이대를 골라 주세요.';else if(!one('sx'))m='성별을 골라 주세요.';
-else if(!document.getElementById('a1').checked)m='필수 동의에 체크해 주세요.';
-if(m){ev.preventDefault();er.textContent=m;return}
-f.querySelector('#ph').value=p.replace(/^([0-9]{3})([0-9]{3,4})([0-9]{4})$/,'$1-$2-$3');
-document.getElementById('nwv').value=document.getElementById('nw').checked?"동의합니다 (새 재무정보·이벤트 소식을 문자로 받기)":"동의하지 않습니다";er.textContent='';sent=true;});
-document.getElementById('gf').addEventListener('load',function(){if(!sent)return;f.style.display='none';document.getElementById('dn').style.display='block';document.getElementById('apply').scrollIntoView({behavior:'smooth'})});})();
+(function(){try{var s=new URLSearchParams(location.search).get('src');if(s)sessionStorage.setItem('src',s)}catch(e){}
+if(location.hash==='#apply'&&!document.getElementById('apply')){location.replace('apply.html'+location.search);return}
+document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});})();
 </script><script>
 /* 1분 재무 점검(12-08 밤) — 이 화면 안에서만 계산한다. 저장·전송 없음 */
 (function(){var $=function(i){return document.getElementById(i)},F=$('ck');if(!F)return;var ids=['ckI','ckX','ckL','ckB'],H={};

@@ -417,7 +417,7 @@ body{background:var(--bg);color:var(--text)}
 function go(n){i=n;S.forEach(function(s,k){s.classList.toggle('on',k==n)});B.forEach(function(b){var on=+b.dataset.i==n;b.classList.remove('on');void b.offsetWidth;if(on)b.classList.add('on')});clearTimeout(t);t=setTimeout(function(){go((i+1)%S.length)},7000)}
 B.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.i)})});if(S.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(function(){go(1)},7000);
 document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
-var M={"a": "광고-A체크카드", "b": "광고-B연말정산", "c": "광고-C돈관리테스트", "yt": "유튜브", "insta": "인스타그램", "blog": "기타"},q=new URLSearchParams(location.search),s=(q.get('src')||(function(){try{return sessionStorage.getItem('src')}catch(e){return ''}})()||'').toLowerCase();if(M[s])document.getElementById('src').value=M[s];
+var M={"a": "광고-A체크카드", "b": "광고-B연말정산", "c": "광고-C돈관리테스트", "yt": "유튜브", "insta": "인스타그램", "blog": "기타", "fin": "광고-재무상담"},q=new URLSearchParams(location.search),s=(q.get('src')||(function(){try{return sessionStorage.getItem('src')}catch(e){return ''}})()||'').toLowerCase();if(M[s])document.getElementById('src').value=M[s];
 var f=document.getElementById('f'),er=document.getElementById('er'),sent=false;function one(id){return document.querySelector('#'+id+' input:checked')}
 f.addEventListener('submit',function(ev){var n=f.querySelector('#nm').value.trim(),p=f.querySelector('#ph').value.replace(/[^0-9]/g,''),m='';
 if(!n)m='성함을 적어 주세요.';else if(!/^01[016789][0-9]{7,8}$/.test(p))m='휴대폰 번호를 확인해 주세요.';else if(!one('tp'))m='이야기 나누고 싶은 주제를 하나 이상 골라 주세요.';

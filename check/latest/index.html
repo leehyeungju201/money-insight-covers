@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>머니인사이트 리포트</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9eaee;font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#141f3d;word-break:keep-all}
+main{max-width:760px;margin:0 auto;padding-bottom:84px}img{display:block;width:100%;height:auto;margin:0 0 10px;background:#fff}
+.end{padding:18px 20px 26px;line-height:1.6;font-size:15px}.end a{color:#141f3d}.prev{display:block;margin-top:14px;padding:14px 16px;background:#fff;border-radius:10px;text-decoration:none}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #d5d8e0;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.bar div{max-width:732px;margin:0 auto;display:flex;gap:10px}.bar a{flex:1;text-align:center;padding:13px 8px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.a{background:#141f3d;color:#fff}.b{background:#f0e7d2;color:#141f3d}
+</style></head><body><main id="m"></main>
+<div class="bar"><div><a class="b" id="pdf">PDF로 저장</a><a class="a" href="../../apply.html?src=insta">상담 신청</a></div></div>
+<script>
+var D={"insurance": {"t": "안 받은 실손보험금 찾기", "n": 6, "w": 1280, "h": 1810}, "housing": {"t": "청약통장 세금·점수 계산", "n": 6, "w": 1280, "h": 1810}, "yearend": {"t": "연봉별 줄어드는 세금 계산", "n": 8, "w": 1280, "h": 1810}, "card": {"t": "카드값 나눠 낼 때 수수료 계산", "n": 6, "w": 1280, "h": 1810}, "loan": {"t": "대출 이자 늘고 줄어드는 돈 계산", "n": 6, "w": 1280, "h": 1810}, "inherit": {"t": "부모님 빚, 3개월 안에 정하기", "n": 6, "w": 1280, "h": 1810}, "scam": {"t": "실제 6억 피해 사례와 환급 절차", "n": 6, "w": 1280, "h": 1810}, "heating": {"t": "난방비 지원 3가지 합산 계산", "n": 6, "w": 1280, "h": 1810}, "salary": {"t": "2027년 일한 시간별 월급 계산", "n": 6, "w": 1280, "h": 1810}},S=[["2026-12-16T17:00:00+09:00", "scam"], ["2026-12-17T17:00:00+09:00", "yearend"], ["2026-12-18T17:00:00+09:00", "heating"], ["2026-12-21T17:00:00+09:00", "yearend"], ["2026-12-31T17:00:00+09:00", "salary"], ["2027-01-01T17:00:00+09:00", "yearend"], ["2027-01-05T17:00:00+09:00", "housing"], ["2027-01-06T17:00:00+09:00", "yearend"], ["2027-01-08T17:00:00+09:00", "loan"], ["2027-01-09T09:00:00+09:00", "yearend"]],now=Date.now(),i=0;
+for(var k=0;k<S.length;k++)if(Date.parse(S[k][0])<=now)i=k;
+var t=new URLSearchParams(location.search).get("t"),id=D[t]?t:S[i][1],d=D[id],m=document.getElementById("m"),h="";
+for(k=0;k<d.n;k++)h+='<img src="../pages/'+id+'/'+k+'.webp" width="'+d.w+'" height="'+d.h+'" alt="'+d.t+' 리포트 '+(k+1)+'쪽"'+(k>1?' loading="lazy"':'')+'>';
+h+='<div class="end">본 콘텐츠는 참고용 정보이며 투자 권유·수익 보장이 아닙니다. 투자 책임은 본인에게 있습니다.';
+if(!D[t]&&i>0){var p=S[i-1][1];h+='<a class="prev" href="?t='+p+'">바로 앞 주제 영상을 보고 오셨다면<br><b>'+D[p].t+' 리포트 열기</b></a>'}
+m.innerHTML=h+'</div>';document.title=d.t+" 리포트 | 머니인사이트";document.getElementById("pdf").href="../"+id+".pdf";
+</script></body></html>
